@@ -1,7 +1,7 @@
 ## PartyInviteCloseEvent
 ```
 @EventHandler
-public void onPartyInvite(PartyInviteCloseEvent e){
+public void onPartyInviteClose(PartyInviteCloseEvent e){
 	ProxiedPlayer host = e.getHost();
 	ProxyParty party = e.getParty();
 	ProxiedPlayer player = e.getPlayer();
