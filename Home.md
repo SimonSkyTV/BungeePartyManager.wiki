@@ -11,3 +11,12 @@
 * **/party disband**              -       Löst eine Party auf (Nur als Party-Owner möglich)
 * **/party toggle**               -       Aktiviert/Deaktiviert Party-Anfragen
 
+## API
+[PartyAPI](https://github.com/SimonSkyTV/unge-partysystem/wiki/API)
+
+## EventHandler
+[PartyInviteEvent](https://github.com/SimonSkyTV/unge-partysystem/wiki/PartyInviteEvent)
+[PartyInviteCloseEvent](https://github.com/SimonSkyTV/unge-partysystem/wiki/PartyInviteCloseEvent)
+[PartyJoinEvent](https://github.com/SimonSkyTV/unge-partysystem/wiki/PartyJoinEvent)
+[PartyQuitEvent](https://github.com/SimonSkyTV/unge-partysystem/wiki/PartyQuitEvent)
+[PartyCloseEvent](https://github.com/SimonSkyTV/unge-partysystem/wiki/PartyCloseEvent)
