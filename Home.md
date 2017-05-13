@@ -20,3 +20,6 @@
 * [PartyJoinEvent](https://github.com/SimonSkyTV/unge-partysystem/wiki/PartyJoinEvent)
 * [PartyQuitEvent](https://github.com/SimonSkyTV/unge-partysystem/wiki/PartyQuitEvent)
 * [PartyCloseEvent](https://github.com/SimonSkyTV/unge-partysystem/wiki/PartyCloseEvent)
+
+## ProxyParty
+* [ProxyParty](https://github.com/SimonSkyTV/unge-partysystem/wiki/ProxyParty)
