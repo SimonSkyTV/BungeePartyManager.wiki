@@ -12,7 +12,7 @@
 * **/party toggle**               -       Aktiviert/Deaktiviert Party-Anfragen
 
 ## Setup
-* [config.yml](https://github.com/SimonSkyTV/unge-partysystem/wiki/Setup)
+* [config.yml](https://github.com/SimonSkyTV/unge-partysystem/wiki/Config)
 
 ## API
 * [PartyAPI](https://github.com/SimonSkyTV/unge-partysystem/wiki/API)
