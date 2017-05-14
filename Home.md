@@ -1,5 +1,5 @@
-# unge-partysystem
-**Unge-Partysystem** ist ein Partysystem welches für bewerbungszwecke für das ungeserverteam gecodet wurde.
+# BungeePartyManager
+**BungeePartyManager** ist ein Partysystem welches speziell für Bungeecord Netzwerke ausgelegt ist.
 
 ## Commands
 
@@ -12,17 +12,17 @@
 * **/party toggle**               -       Aktiviert/Deaktiviert Party-Anfragen
 
 ## Setup
-* [config.yml](https://github.com/SimonSkyTV/unge-partysystem/wiki/Config)
+* [config.yml](https://github.com/SimonSkyTV/BungeePartyManager/wiki/Config)
 
 ## API
-* [PartyAPI](https://github.com/SimonSkyTV/unge-partysystem/wiki/API)
+* [PartyAPI](https://github.com/SimonSkyTV/BungeePartyManager/wiki/API)
 
 ## EventHandler
-* [PartyInviteEvent](https://github.com/SimonSkyTV/unge-partysystem/wiki/PartyInviteEvent)
-* [PartyInviteCloseEvent](https://github.com/SimonSkyTV/unge-partysystem/wiki/PartyInviteCloseEvent)
-* [PartyJoinEvent](https://github.com/SimonSkyTV/unge-partysystem/wiki/PartyJoinEvent)
-* [PartyQuitEvent](https://github.com/SimonSkyTV/unge-partysystem/wiki/PartyQuitEvent)
-* [PartyCloseEvent](https://github.com/SimonSkyTV/unge-partysystem/wiki/PartyCloseEvent)
+* [PartyInviteEvent](https://github.com/SimonSkyTV/BungeePartyManager/wiki/PartyInviteEvent)
+* [PartyInviteCloseEvent](https://github.com/SimonSkyTV/BungeePartyManager/wiki/PartyInviteCloseEvent)
+* [PartyJoinEvent](https://github.com/SimonSkyTV/BungeePartyManager/wiki/PartyJoinEvent)
+* [PartyQuitEvent](https://github.com/SimonSkyTV/BungeePartyManager/wiki/PartyQuitEvent)
+* [PartyCloseEvent](https://github.com/SimonSkyTV/BungeePartyManager/wiki/PartyCloseEvent)
 
 ## ProxyParty
-* [ProxyParty](https://github.com/SimonSkyTV/unge-partysystem/wiki/ProxyParty)
+* [ProxyParty](https://github.com/SimonSkyTV/BungeePartyManager/wiki/ProxyParty)
